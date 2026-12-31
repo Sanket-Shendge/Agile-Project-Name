@@ -1,2 +1,2 @@
 # Agile-Project-Name
-mini projectv for agile practical
+mini project for agile practical
